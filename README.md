@@ -2,7 +2,8 @@
 
 One small screen, built to feel polished. Dark theme, no backend, no keys: replies are scripted so the animations are the star.
 
-**Demo video:** `demo.mp4` (about 26 s). **Run it:** `npm install && npx expo start` (press `w` for web, or scan the QR code with Expo Go).
+**Live demo:** https://rentesy-chat-ui.vercel.app/  
+**Demo video:** https://drive.google.com/file/d/1h1O7iSpnsdtlkToniUvClQQl-N3FrGkO/view?usp=sharing (about 26 s, also in the repo as `demo.mp4`). **Run it:** `npm install && npx expo start` (press `w` for web, or scan the QR code with Expo Go).
 
 ## What animates
 
